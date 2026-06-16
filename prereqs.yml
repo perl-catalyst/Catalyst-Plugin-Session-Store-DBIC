@@ -1,0 +1,25 @@
+runtime:
+  requires:
+    perl:                   5.008
+    Carp:                   0
+    Catalyst:               5.65 # For setup_finished
+    Catalyst::Exception:    0
+    Catalyst::Plugin::Session::Store::Delegate: 0.05
+    Class::Accessor::Fast:  0
+    DBIx::Class:            0.07000 # For find with unique constraints
+    MIME::Base64:           0
+    MRO::Compat:            0
+    Scalar::Util:           0
+    Storable:               0
+test:
+  requires:
+    FindBin:                0
+    Test::More:             0.88
+    Test::Needs:            0
+    Test::Warnings:         0.005
+develop:
+  requires:
+    DBD::SQLite:                                0
+    Catalyst::Model::DBIC::Schema:              0
+    Catalyst::Plugin::Session::State::Cookie:   0
+    Test::WWW::Mechanize::Catalyst:             0
